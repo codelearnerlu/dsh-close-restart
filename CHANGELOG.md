@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.2 — 2026-12-25
+
+- 将商店图标改为 `assets/storefront-icon.png` 并同步更新 README 引用，避开 GitHub Raw 对已替换旧文件的 CDN 缓存，确保市场卡片、README 与插件管理器立即显示修正后的图形。运行时无变化。
+
 ## 2.0.1 — 2026-12-25
 
 - 修复市场卡片与 README 使用的 `assets/icon-180.png`：改为直接从 `icon.svg` 渲染，修正此前手写栅格化造成的圆弧角度错误和图形变形。矢量图标与插件功能均未改变。

@@ -1,6 +1,6 @@
 # dsh-close-restart · 重启与退出
 
-![dsh-close-restart icon](https://raw.githubusercontent.com/codelearnerlu/dsh-close-restart/main/assets/icon-180.png)
+![dsh-close-restart icon](https://raw.githubusercontent.com/codelearnerlu/dsh-close-restart/main/assets/storefront-icon.png)
 
 为 **DeepSeek Harness（DSH）Windows 桌面端** 标题栏加上两个带防误触保护的按钮：**重启 Harness** 和 **完全退出 Harness**。
 
@@ -88,7 +88,7 @@ index.js (Host)
 | `client.js` | 客户端：标题栏按钮、悬停保护、状态提示、设置页 |
 | `cordis.patch.yml` | DSH bundle 挂载声明 |
 | `locale/en.json`、`locale/zh.json` | 插件管理器显示用的标题与说明 |
-| `icon.svg`、`assets/icon-180.png` | 原始矢量图标与 180px 商店图标 |
+| `icon.svg`、`assets/storefront-icon.png` | 原始矢量图标与由它直接渲染的 180px 商店图标 |
 | `test/*.test.mjs` | Host 路由校验、清理与包元数据测试 |
 | `CHANGELOG.md` | 版本记录 |
 | `LICENSE` | MIT 许可证 |

@@ -1,6 +1,6 @@
 {
   "name": "dsh-close-restart",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Windows desktop titlebar buttons that restart or fully exit DeepSeek Harness, with a configurable hover guard. 为 DSH Windows 桌面端标题栏添加带悬停保护的重启与完全退出按钮。",
   "license": "MIT",
   "author": "codelearnerlu",
