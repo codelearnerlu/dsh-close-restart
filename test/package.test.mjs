@@ -39,3 +39,13 @@ test('runtime exports and localized display metadata exist', async () => {
     assert.ok(value.meta.description.length > 20);
   }
 });
+
+test('icon uses two separate, readable glyphs and README references the rendered raster', async () => {
+  const svg = await readFile(new URL('icon.svg', root), 'utf8');
+  assert.match(svg, /viewBox="0 0 64 64"/);
+  assert.equal((svg.match(/<g /g) ?? []).length, 2, 'restart arrow and power symbol are separate groups');
+  assert.match(svg, /stroke="#e9eef8"/, 'restart arrow is off-white');
+  assert.match(svg, /stroke="#f4d58a"/, 'power symbol is warm gold');
+  const readme = await readFile(new URL('README.md', root), 'utf8');
+  assert.match(readme, /dsh-close-restart\/main\/assets\/market-icon\.png/);
+});
