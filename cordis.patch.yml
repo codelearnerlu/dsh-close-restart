@@ -1,0 +1,3 @@
+- insert:
+    - id: close-restart
+      name: dsh-close-restart

@@ -1,0 +1,61 @@
+{
+  "name": "dsh-close-restart",
+  "version": "2.0.0",
+  "description": "Windows desktop titlebar buttons that restart or fully exit DeepSeek Harness, with a configurable hover guard. 为 DSH Windows 桌面端标题栏添加带悬停保护的重启与完全退出按钮。",
+  "license": "MIT",
+  "author": "codelearnerlu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codelearnerlu/dsh-close-restart.git"
+  },
+  "homepage": "https://github.com/codelearnerlu/dsh-close-restart#readme",
+  "bugs": {
+    "url": "https://github.com/codelearnerlu/dsh-close-restart/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "desktop",
+    "windows",
+    "electron",
+    "restart",
+    "quit"
+  ],
+  "type": "module",
+  "os": [
+    "win32"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check index.js && node --check client.js && node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

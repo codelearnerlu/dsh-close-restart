@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Restart and exit",
+    "description": "Adds restart and full-exit buttons to the Windows desktop titlebar. Each button arms only after a configurable hover time (1 s by default, adjustable from 0 to 10 s in settings) to prevent accidental clicks. Restart reopens Harness; exit quits completely without leaving it in the tray."
+  }
+}
