@@ -15,7 +15,7 @@ test('package is a self-contained DSH bundle with public metadata', () => {
   assert.ok(packageJson.files.includes('index.js'));
   assert.ok(packageJson.files.includes('client.js'));
   assert.ok(packageJson.files.includes('locale/*.json'));
-  assert.ok(packageJson.engines.dsh.length > 0);
+  assert.equal(packageJson.engines.dsh, '^0.4.0-rc.2');
 });
 
 test('bundle patch inserts the package host entry', () => {
