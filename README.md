@@ -19,7 +19,7 @@ Restart or fully exit the DeepSeek Harness desktop app on Windows from two guard
 
 ## 安装 / Install
 
-要求：DSH `^0.4.0-rc.2`，Windows 桌面端。
+要求：DSH `>=0.3.0-rc.5 <0.5.0-0`，Windows 桌面端。
 
 插件上架后，可以在 DSH 的插件市场里搜索 `dsh-close-restart` 安装。
 
@@ -74,11 +74,13 @@ index.js (Host)
 
 | 项目 | 说明 |
 |---|---|
-| DSH | `^0.4.0-rc.2`（`engines.dsh`） |
+| DSH | `>=0.3.0-rc.5 <0.5.0-0`（`engines.dsh`） |
 | 系统 | Windows（`os: ["win32"]`） |
 | 运行环境 | 仅 DSH Desktop / Electron；Web 版不显示按钮 |
 | 运行时依赖 | 无 |
 | 许可证 | MIT |
+
+DSH 的兼容性检查会纳入预发布版本，所以上面的范围覆盖 `0.3.0-rc.5` 起的 `0.3.x`、DSH `0.4.0` 的各个预发布版与 `0.4.x`，不包含 `0.5.0` 及以后版本。
 
 ## 文件 / Files
 
